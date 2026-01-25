@@ -1,10 +1,6 @@
 <h1 align="center">Hi 👋, I'm Alessandro</h1>
 <h3 align="center">Beginner Programmer & Aspiring Game Developer 🎮</h3>
 
-<p align="center">
-  Passionate about learning, creating, and building interactive experiences.
-</p>
-
 ---
 
 ### 🚀 About Me
